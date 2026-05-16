@@ -1,0 +1,21 @@
+{
+  "name": "kolonix-skills",
+  "owner": {
+    "name": "Rino Alfian",
+    "email": "rino.alpin@gmail.com"
+  },
+  "metadata": {
+    "description": "Kolonix open-source skills for Claude Code — code review, PR automation, and dev workflows",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "code-review",
+      "description": "AI-powered PR code review skill. Fetches PR diffs, analyzes for bugs/security/performance/patterns, and posts inline reviews. Zero server needed — runs entirely via Claude Code + gh CLI.",
+      "source": "./",
+      "skills": [
+        "./skills/code-review"
+      ]
+    }
+  ]
+}
